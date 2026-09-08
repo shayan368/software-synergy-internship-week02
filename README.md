@@ -74,3 +74,5 @@ src/
 ## Internship Task
 
 This project was created to fulfill the requirements of the "Task 02: Product Management Dashboard" internship assignment.
+
+Live demo : https://software-synergy-internship-week02.vercel.app/
